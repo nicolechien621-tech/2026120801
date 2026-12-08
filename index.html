@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordFlow AI | 2027 英語字彙學習平台的心流趨勢</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #2563eb 0%, #4f46e5 50%, #0d9488 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .tab-active {
+            border-bottom: 2px solid #2563eb;
+            color: #2563eb;
+            font-weight: 700;
+        }
+        /* 自訂滑桿樣式 */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #2563eb;
+            cursor: pointer;
+            margin-top: -6px;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.4);
+            transition: transform 0.1s ease;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 8px;
+            cursor: pointer;
+            background: #e2e8f0;
+            border-radius: 4px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- 導覽列 -->
+    <nav class="sticky top-0 z-50 glass-card border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold shadow-md">
+                        WF
+                    </div>
+                    <div>
+                        <span class="font-bold text-lg tracking-tight text-slate-900">WORD FLOW <span class="text-blue-600">/ AI</span></span>
+                        <span class="hidden sm:inline-block text-xs text-slate-500 ml-2 border-l border-slate-300 pl-2">學習體驗研究 ・ 2026.12.08</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm font-medium text-slate-600">
+                    <a href="#trends" class="hover:text-blue-600 transition">市場與數據</a>
+                    <a href="#memory" class="hover:text-blue-600 transition">心流與記憶</a>
+                    <a href="#directions" class="hover:text-blue-600 transition">五大測試方向</a>
+                    <a href="#demo" class="hover:text-blue-600 transition text-blue-600 font-semibold"><i class="fa-solid fa-play-circle mr-1"></i>5分鐘課程模擬</a>
+                    <a href="#experiment" class="hover:text-blue-600 transition">成效模擬器</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 區塊 -->
+    <header class="relative overflow-hidden bg-white border-b border-slate-200 pt-12 pb-16 sm:pt-16 sm:pb-24">
+        <div class="absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:20px_20px] opacity-40"></div>
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center space-x-2 bg-blue-50 border border-blue-200 text-blue-700 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-6">
+                <span>2027 / ENGLISH VOCABULARY + FLOW</span>
+                <span>•</span>
+                <span>適用對象：台灣成人自學者</span>
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-6">
+                2027 英語字彙學習平台的<span class="gradient-text">心流趨勢</span>
+            </h1>
+            <div class="max-w-3xl mx-auto bg-gradient-to-r from-blue-600 to-indigo-700 text-white p-6 sm:p-8 rounded-2xl shadow-xl text-left relative overflow-hidden">
+                <div class="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-white opacity-10 rounded-full blur-xl"></div>
+                <div class="flex items-start space-x-4">
+                    <div class="p-3 bg-white/15 rounded-xl shrink-0 mt-1">
+                        <i class="fa-solid fa-lightbulb text-2xl text-amber-300"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xs uppercase tracking-wider text-blue-200 font-bold mb-1">核心設計主張 (Core Hypothesis)</h2>
+                        <p class="text-lg sm:text-xl font-medium leading-relaxed">
+                            「最值得優先測試的設計，是讓學習者在<span class="underline decoration-amber-300 decoration-2 underline-offset-4 font-bold">同一個情境</span>裡，從看懂單字走到自己說出一句話。七天後再換個情境，驗證能否獨立使用。」
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-6 text-xs sm:text-sm text-slate-500 max-w-2xl mx-auto">
+                研究範圍涵蓋全球語言平台與第二語言研究。2027年的判斷屬產品推論，沒有採用未經驗證的市場佔有率或心流普及率。
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- 區塊一：市場需求與使用頻率 (圖1 & 圖2) -->
+        <section id="trends" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-blue-600 font-bold text-sm tracking-wider uppercase">01 / 市場現況與行為洞察</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">英語需求廣泛，平台使用頻率也在提高</h2>
+                <p class="text-slate-600 mt-2">2025年，英語在 Duolingo 的 154 個國家排名第一，占其統計國家的 <strong class="text-slate-900">79%</strong>（以國家為單位，無法換算成學習者占比）[1]。</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- 左側：圖1 互動長條圖 -->
+                <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap justify-between items-center gap-2 mb-6">
+                            <div>
+                                <h3 class="font-bold text-lg text-slate-900">圖1：Duolingo 全平台活躍人數 (百萬人)</h3>
+                                <p class="text-xs text-slate-500">2025 vs 2026 第二季與第三季對比 [2-3]</p>
+                            </div>
+                            <div class="inline-flex rounded-lg bg-slate-100 p-1 text-xs font-medium">
+                                <button onclick="toggleChart1('all')" id="btn-c1-all" class="px-3 py-1.5 rounded-md bg-white text-blue-600 shadow-sm transition">全部顯示</button>
+                                <button onclick="toggleChart1('dau')" id="btn-c1-dau" class="px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900 transition">僅看日活 (DAU)</button>
+                                <button onclick="toggleChart1('mau')" id="btn-c1-mau" class="px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900 transition">僅看月活 (MAU)</button>
+                            </div>
+                        </div>
+
+                        <!-- 數據視覺化條狀圖 -->
+                        <div class="space-y-6 my-4" id="chart1-container">
+                            <!-- Q2 日活 -->
+                            <div class="c1-group c1-dau">
+                                <div class="flex justify-between text-sm font-medium mb-1.5">
+                                    <span class="text-slate-700">Q2 日活躍人數 (DAU)</span>
+                                    <span class="text-emerald-600 font-semibold text-xs bg-emerald-50 px-2 py-0.5 rounded-full">年增 +23.1%</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center space-x-3">
+                                        <span class="w-12 text-xs text-slate-500 font-mono">25 Q2</span>
+                                        <div class="flex-1 bg-slate-100 rounded-full h-6 overflow-hidden">
+                                            <div class="bg-slate-400 h-full rounded-full flex items-center justify-end pr-2.5 text-white text-xs font-bold transition-all duration-700" style="width: 31.1%">47.7M</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span class="w-12 text-xs text-blue-600 font-bold font-mono">26 Q2</span>
+                                        <div class="flex-1 bg-blue-50 rounded-full h-6 overflow-hidden">
+                                            <div class="bg-blue-600 h-full rounded-full flex items-center justify-end pr-2.5 text-white text-xs font-bold transition-all duration-700" style="width: 38.3%">58.7M</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Q3 日活 -->
+                            <div class="c1-group c1-dau">
+                                <div class="flex justify-between text-sm font-medium mb-1.5">
+                                    <span class="text-slate-700">Q3 日活躍人數 (DAU)</span>
+                                    <span class="text-emerald-600 font-semibold text-xs bg-emerald-50 px-2 py-0.5 rounded-full">年增 +28.5%</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center space-x-3">
+                                        <span class="w-12 text-xs text-slate-500 font-mono">25 Q3</span>
+                                        <div class="flex-1 bg-slate-100 rounded-full h-6 overflow-hidden">
+                                            <div class="bg-slate-400 h-full rounded-full flex items-center justify-end pr-2.5 text-white text-xs font-bold transition-all duration-700" style="width: 33.0%">50.5M</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span class="w-12 text-xs text-blue-600 font-bold font-mono">26 Q3</span>
+                                        <div class="flex-1 bg-blue-50 rounded-full h-6 overflow-hidden">
+                                            <div class="bg-blue-600 h-full rounded-full flex items-center justify-end pr-2.5 text-white text-xs font-bold transition-all duration-700" style="width: 42.4%">64.9M</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Q2 月活 -->
+                            <div class="c1-group c1-mau">
+                                <div class="flex justify-between text-sm font-medium mb-1.5">
+                                    <span class="text-slate-700">Q2 月活躍人數 (MAU)</span>
+                                    <span class="text-indigo-600 font-semibold text-xs bg-indigo-50 px-2 py-0.5 rounded-full">年增 +9.6%</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center space-x-3">
+                                        <span class="w-12 text-xs text-slate-500 font-mono">25 Q2</span>
+                                        <div class="flex-1 bg-slate-100 rounded-full h-6 overflow-hidden">
+                                            <div class="bg-slate-400 h-full rounded-full flex items-center justify-end pr-2.5 text-white text-xs font-bold transition-all duration-700" style="width: 83.8%">128.3M</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span class="w-12 text-xs text-indigo-600 font-bold font-mono">26 Q2</span>
+                                        <div class="flex-1 bg-indigo-50 rounded-full h-6 overflow-hidden">
+                                            <div class="bg-indigo-600 h-full rounded-full flex items-center justify-end pr-2.5 text-white text-xs font-bold transition-all duration-700" style="width: 91.8%">140.6M</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Q3 月活 -->
+                            <div class="c1-group c1-mau">
+                                <div class="flex justify-between text-sm font-medium mb-1.5">
+                                    <span class="text-slate-700">Q3 月活躍人數 (MAU)</span>
+                                    <span class="text-indigo-600 font-semibold text-xs bg-indigo-50 px-2 py-0.5 rounded-full">年增 +13.2%</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-center space-x-3">
+                                        <span class="w-12 text-xs text-slate-500 font-mono">25 Q3</span>
+                                        <div class="flex-1 bg-slate-100 rounded-full h-6 overflow-hidden">
+                                            <div class="bg-slate-400 h-full rounded-full flex items-center justify-end pr-2.5 text-white text-xs font-bold transition-all duration-700" style="width: 88.4%">135.3M</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span class="w-12 text-xs text-indigo-600 font-bold font-mono">26 Q3</span>
+                                        <div class="flex-1 bg-indigo-50 rounded-full h-6 overflow-hidden">
+                                            <div class="bg-indigo-600 h-full rounded-full flex items-center justify-end pr-2.5 text-white text-xs font-bold transition-all duration-700" style="width: 100%">153.1M</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-4 pt-3 border-t border-slate-100">
+                        註：第三季日活年增 28.5%，月活年增 13.2%。數字包含其他語言與科目。
+                    </p>
+                </div>
+
+                <!-- 右側：圖2 黏著度與研究解讀 -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-6">
+                    <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                        <h3 class="font-bold text-lg text-slate-900 mb-1">圖2：日活占月活比例 (DAU / MAU)</h3>
+                        <p class="text-xs text-slate-500 mb-6">使用頻率提高約 5.1 個百分點</p>
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <div class="text-xs text-slate-500 font-medium mb-2">第二季 (Q2) 對比</div>
+                                <div class="flex items-baseline justify-between">
+                                    <div>
+                                        <span class="text-xs text-slate-400 block">2025</span>
+                                        <span class="text-lg font-bold text-slate-600">37.2%</span>
+                                    </div>
+                                    <i class="fa-solid fa-arrow-right text-slate-300 text-xs"></i>
+                                    <div class="text-right">
+                                        <span class="text-xs text-blue-600 font-semibold block">2026</span>
+                                        <span class="text-2xl font-extrabold text-blue-600">41.7%</span>
+                                    </div>
+                                </div>
+                                <div class="mt-2 text-xs text-emerald-600 font-semibold">+4.5% 百分點</div>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-blue-50/50 border border-blue-200/80">
+                                <div class="text-xs text-slate-600 font-medium mb-2">第三季 (Q3) 對比</div>
+                                <div class="flex items-baseline justify-between">
+                                    <div>
+                                        <span class="text-xs text-slate-400 block">2025</span>
+                                        <span class="text-lg font-bold text-slate-600">37.3%</span>
+                                    </div>
+                                    <i class="fa-solid fa-arrow-right text-blue-300 text-xs"></i>
+                                    <div class="text-right">
+                                        <span class="text-xs text-blue-600 font-semibold block">2026</span>
+                                        <span class="text-2xl font-extrabold text-blue-600">42.4%</span>
+                                    </div>
+                                </div>
+                                <div class="mt-2 text-xs text-emerald-600 font-semibold">+5.1% 百分點</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 研究員的批判性思考卡片 -->
+                    <div class="bg-amber-50/80 border border-amber-200 p-6 rounded-2xl flex-1 flex flex-col justify-center">
+                        <div class="flex items-center space-x-2 text-amber-800 font-bold text-sm mb-2">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            <span>數據背後的盲點：高頻率 ≠ 真學會</span>
+                        </div>
+                        <p class="text-sm text-amber-900/90 leading-relaxed">
+                            使用頻率提高值得關注，但日活/月活為彙總比率，並非個人留存率。這些數字<strong>無法說明使用者是否專注、為何回訪，或真正記住了多少單字</strong>。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 區塊二：心流與記憶 (圖3) -->
+        <section id="memory" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-blue-600 font-bold text-sm tracking-wider uppercase">02 / 認知科學與記憶實證</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">進入心流，七天後就記得住嗎？</h2>
+                <p class="text-slate-600 mt-2">心流指投入眼前活動、注意力集中且感到能掌握挑戰的狀態。<strong>清楚的任務、相稱的難度與可立即採用的回饋</strong>，都是平台可調整的條件。</p>
+            </div>
+
+            <!-- 實證數據摘要卡片 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="text-3xl font-extrabold text-blue-600 mb-1">r = 0.65</div>
+                    <div class="text-sm font-bold text-slate-900 mb-2">心流與短期字彙成績正相關 [4]</div>
+                    <p class="text-xs text-slate-500 leading-relaxed">一項65人的英語外語學習研究發現兩者呈正相關，但<strong>不能解讀為記憶提高65%</strong>，原有程度或動機也可能影響兩者。</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="text-3xl font-extrabold text-indigo-600 mb-1">123 項</div>
+                    <div class="text-sm font-bold text-slate-900 mb-2">第二語言心流實證研究回顧 [5]</div>
+                    <p class="text-xs text-slate-500 leading-relaxed">涵蓋 2003–2025 年的系統性回顧。這是學術研究數量，無法據此直接推算現代 App 使用者進入心流的比例。</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="text-3xl font-extrabold text-teal-600 mb-1">48 項實驗</div>
+                    <div class="text-sm font-bold text-slate-900 mb-2">間隔練習具中到大的效果 [7]</div>
+                    <p class="text-xs text-slate-500 leading-relaxed">涵蓋3,411人。較長間隔在延後測驗較有利，等距與逐漸拉長間隔未見顯著差異。<strong>建議試行第 1、3、7 天複習</strong>。</p>
+                </div>
+            </div>
+
+            <!-- 圖3：詞義回想 vs 詞形回想 -->
+            <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h3 class="font-bold text-lg text-slate-900">圖3：延後測驗時，自己想出英文更吃力</h3>
+                        <p class="text-xs text-slate-500">22 項研究、100 個效果量｜平均學習增益百分比 (0-100%) [6]</p>
+                    </div>
+                    <div class="flex items-center space-x-4 text-xs font-medium">
+                        <span class="flex items-center"><span class="w-3 h-3 rounded-full bg-blue-500 mr-1.5"></span>立即測驗</span>
+                        <span class="flex items-center"><span class="w-3 h-3 rounded-full bg-rose-500 mr-1.5"></span>延後測驗</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-6">
+                        <!-- 詞義回想 -->
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-slate-900">詞義回想 (看到英文 → 想出中文意思)</span>
+                                <span class="text-xs font-bold text-rose-600 bg-rose-50 px-2 py-0.5 rounded">-20.7 個百分點</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mb-4">被動辨識較容易維持</p>
+                            
+                            <div class="space-y-3">
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold mb-1">
+                                        <span class="text-blue-700">立即測驗</span>
+                                        <span class="text-blue-700">60.1%</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 rounded-full h-4">
+                                        <div class="bg-blue-500 h-4 rounded-full" style="width: 60.1%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold mb-1">
+                                        <span class="text-rose-700">延後測驗</span>
+                                        <span class="text-rose-700">39.4%</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 rounded-full h-4">
+                                        <div class="bg-rose-500 h-4 rounded-full" style="width: 39.4%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 詞形回想 -->
+                        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="font-bold text-slate-900">詞形回想 (根據意思 → 自己產出英文)</span>
+                                <span class="text-xs font-bold text-rose-600 bg-rose-50 px-2 py-0.5 rounded">-33.4 個百分點</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mb-4">主動產出遺忘幅度最大，也是口說關鍵</p>
+                            
+                            <div class="space-y-3">
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold mb-1">
+                                        <span class="text-blue-700">立即測驗</span>
+                                        <span class="text-blue-700">58.5%</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 rounded-full h-4">
+                                        <div class="bg-blue-500 h-4 rounded-full" style="width: 58.5%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold mb-1">
+                                        <span class="text-rose-700">延後測驗</span>
+                                        <span class="text-rose-700">25.1%</span>
+                                    </div>
+                                    <div class="w-full bg-slate-200 rounded-full h-4">
+                                        <div class="bg-rose-500 h-4 rounded-full" style="width: 25.1%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 右側重點整理 -->
+                    <div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white p-6 sm:p-8 rounded-2xl space-y-5">
+                        <div class="inline-block bg-blue-500/20 text-blue-300 border border-blue-400/30 text-xs font-bold px-3 py-1 rounded-full">
+                            關鍵差距分析
+                        </div>
+                        <h4 class="text-xl font-bold leading-snug">
+                            立即測驗只差 <span class="text-amber-300">1.6</span> 點，延後測驗卻相差 <span class="text-rose-400">14.3</span> 點！
+                        </h4>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            許多平台在課堂當下給學習者「我學會了」的錯覺（立即測驗皆近 60%），但若缺乏主動提取英文詞形的練習，延後測驗時「說出/寫出英文」的能力會驟降至 <strong>25.1%</strong>。
+                        </p>
+                        <div class="pt-4 border-t border-slate-700">
+                            <div class="text-xs font-bold text-teal-400 uppercase tracking-wider mb-1">設計建議</div>
+                            <p class="text-sm text-slate-200">
+                                先讓學習者<strong>試著回想</strong>，再提供提示。可試行<strong>第 1、3、7 天</strong>複習，並保留<strong>未提前練過的新情境</strong>做測驗。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 區塊三：2027年最值得測試的五個方向 -->
+        <section id="directions" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-blue-600 font-bold text-sm tracking-wider uppercase">03 / 產品策略路線圖</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">2027 年最值得測試的五個方向</h2>
+                <p class="text-slate-600 mt-2">按 WordFlow AI 的建議開發順序排列。點擊各卡片查看「具體設計」與「可能失敗的陷阱」。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4" id="directions-grid">
+                <!-- 方向 01 -->
+                <div onclick="selectDirection(0)" class="dir-card cursor-pointer bg-white border-2 border-blue-600 rounded-2xl p-5 shadow-md transition-all">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-2xl font-black text-blue-600">01</span>
+                        <span class="text-[11px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">直接研究支持</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">主動回想 [6-7]</h3>
+                    <p class="text-xs text-slate-500">逐步收起選項，隔天先讓使用者自己輸入英文。</p>
+                </div>
+
+                <!-- 方向 02 -->
+                <div onclick="selectDirection(1)" class="dir-card cursor-pointer bg-white border border-slate-200 hover:border-blue-300 rounded-2xl p-5 shadow-sm transition-all">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-2xl font-black text-slate-400">02</span>
+                        <span class="text-[11px] font-bold bg-blue-100 text-blue-800 px-2 py-0.5 rounded-full">間接依據</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">難度調整 [4-5]</h3>
+                    <p class="text-xs text-slate-500">連錯兩次提供首字母，連續答對再移除提示。</p>
+                </div>
+
+                <!-- 方向 03 -->
+                <div onclick="selectDirection(2)" class="dir-card cursor-pointer bg-white border border-slate-200 hover:border-blue-300 rounded-2xl p-5 shadow-sm transition-all">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-2xl font-black text-slate-400">03</span>
+                        <span class="text-[11px] font-bold bg-blue-100 text-blue-800 px-2 py-0.5 rounded-full">已上線功能參考</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">自主練習 [8]</h3>
+                    <p class="text-xs text-slate-500">提供「複習錯題」與「直接開口」，預設接續上次進度。</p>
+                </div>
+
+                <!-- 方向 04 -->
+                <div onclick="selectDirection(3)" class="dir-card cursor-pointer bg-white border border-slate-200 hover:border-blue-300 rounded-2xl p-5 shadow-sm transition-all">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-2xl font-black text-slate-400">04</span>
+                        <span class="text-[11px] font-bold bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full">產品假設</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">情境式 AI 對話</h3>
+                    <p class="text-xs text-slate-500">用同一詞完成兩輪對話，結束後只訂正一個重點。</p>
+                </div>
+
+                <!-- 方向 05 -->
+                <div onclick="selectDirection(4)" class="dir-card cursor-pointer bg-white border border-slate-200 hover:border-blue-300 rounded-2xl p-5 shadow-sm transition-all">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-2xl font-black text-slate-400">05</span>
+                        <span class="text-[11px] font-bold bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full">產品假設</span>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-1">專注與記憶分開看</h3>
+                    <p class="text-xs text-slate-500">課後抽樣詢問專注度，隔週再測新情境造句。</p>
+                </div>
+            </div>
+
+            <!-- 方向詳細檢視面板 -->
+            <div id="direction-detail" class="mt-6 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm transition-all">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <div class="md:col-span-7">
+                        <div class="flex items-center space-x-3 mb-2">
+                            <span id="det-badge" class="text-xs font-bold bg-emerald-100 text-emerald-800 px-2.5 py-1 rounded-full">優先順序 01 • 直接研究支持</span>
+                            <h3 id="det-title" class="text-xl font-bold text-slate-900">主動回想 (Active Recall)</h3>
+                        </div>
+                        <p id="det-design" class="text-slate-700 text-base leading-relaxed mt-3">
+                            <strong>具體設計：</strong>逐步收起選項，隔天先讓使用者自己輸入英文。強迫大腦進行「詞形回想」，而非單純依賴視覺辨識。
+                        </p>
+                    </div>
+                    <div class="md:col-span-5 bg-rose-50 border border-rose-200 rounded-xl p-5">
+                        <div class="flex items-center space-x-2 text-rose-800 font-bold text-sm mb-1.5">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <span>可能失敗的原因 (設計陷阱)</span>
+                        </div>
+                        <p id="det-fail" class="text-sm text-rose-900/90 leading-relaxed">
+                            重複原句，讓人只記住答案位置或固定句型，換個情境就無法使用。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 區塊四：一堂五分鐘的課（互動體驗模擬器） -->
+        <section id="demo" class="scroll-mt-24">
+            <div class="bg-gradient-to-br from-indigo-950 via-slate-900 to-blue-950 rounded-3xl p-6 sm:p-10 text-white shadow-2xl border border-indigo-800/50">
+                <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 pb-8 border-b border-white/10">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 bg-blue-500/20 border border-blue-400/30 text-blue-300 px-3 py-1 rounded-full text-xs font-bold mb-3">
+                            <i class="fa-solid fa-stopwatch"></i>
+                            <span>互動體驗：一堂五分鐘的課，如何保持連貫？</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-bold">情境：咖啡店臨時換座位 ☕</h2>
+                        <p class="text-slate-300 text-sm mt-1">今天只設定一個核心目標：用 <code class="bg-white/15 px-2 py-0.5 rounded text-amber-300 font-mono font-bold">available</code> 詢問是否有空位。</p>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-white/10 px-4 py-2.5 rounded-xl border border-white/10">
+                        <div class="text-right">
+                            <div class="text-[11px] text-slate-400">總計時長</div>
+                            <div class="font-mono font-bold text-amber-300 text-lg">05:00 <span class="text-xs font-normal text-slate-300">(300秒)</span></div>
+                        </div>
+                        <button onclick="resetLesson()" class="ml-2 p-2 bg-white/10 hover:bg-white/20 rounded-lg text-xs transition" title="重新開始體驗">
+                            <i class="fa-solid fa-rotate-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 六階段進度條 -->
+                <div class="grid grid-cols-2 sm:grid-cols-6 gap-2 my-6" id="lesson-steps-nav">
+                    <!-- JS 動態生成 -->
+                </div>
+
+                <!-- 互動模擬器主舞台 -->
+                <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-inner min-h-[320px] flex flex-col justify-between" id="lesson-stage">
+                    <!-- JS 動態渲染當前階段互動內容 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 區塊五：七天後成效漏斗模擬器 & A/B 實驗設計 (圖4) -->
+        <section id="experiment" class="scroll-mt-24">
+            <div class="mb-8">
+                <span class="text-blue-600 font-bold text-sm tracking-wider uppercase">05 / 產品實驗與指標評估</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">用一次實驗判斷，哪種體驗值得保留</h2>
+                <p class="text-slate-600 mt-2">圖4：每 1,000 位開始者，七天後有多少人能用出目標詞？（純假設情境，三個比率均以前一階段人數為分母）</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- 左側：互動漏斗模擬器 -->
+                <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex flex-wrap justify-between items-center gap-3 mb-6">
+                        <h3 class="font-bold text-lg text-slate-900">互動成效漏斗模擬器</h3>
+                        <div class="flex space-x-2">
+                            <button onclick="setScenario(65, 30, 50, '保守')" class="px-3 py-1.5 text-xs font-bold rounded-lg border border-slate-300 hover:bg-slate-100 transition">保守 (98人)</button>
+                            <button onclick="setScenario(75, 40, 60, '基準')" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100 transition">基準 (180人)</button>
+                            <button onclick="setScenario(80, 50, 65, '改善')" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">改善 (260人)</button>
+                        </div>
+                    </div>
+
+                    <!-- 滑桿控制區 -->
+                    <div class="space-y-5 bg-slate-50 p-5 rounded-xl border border-slate-200/80 mb-6">
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-1">
+                                <span class="text-slate-700">1. 完成首課率</span>
+                                <span class="text-blue-600 font-mono" id="val-complete">75%</span>
+                            </div>
+                            <input type="range" id="slider-complete" min="30" max="95" value="75" oninput="updateFunnel()" class="w-full">
+                            <div class="text-[11px] text-slate-400 mt-1">基準下提高 5% 可多帶來 <strong>+12</strong> 位成功者</div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-1">
+                                <span class="text-slate-700">2. 完成者第7天回測率 <span class="text-xs font-normal text-amber-600">(算術影響最大)</span></span>
+                                <span class="text-indigo-600 font-mono" id="val-return">40%</span>
+                            </div>
+                            <input type="range" id="slider-return" min="10" max="80" value="40" oninput="updateFunnel()" class="w-full">
+                            <div class="text-[11px] text-slate-400 mt-1">基準下提高 5% 可多帶來 <strong>+22.5</strong> 位成功者</div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-1">
+                                <span class="text-slate-700">3. 回測者新情境答對率</span>
+                                <span class="text-teal-600 font-mono" id="val-correct">60%</span>
+                            </div>
+                            <input type="range" id="slider-correct" min="20" max="90" value="60" oninput="updateFunnel()" class="w-full">
+                            <div class="text-[11px] text-slate-400 mt-1">基準下提高 5% 可多帶來 <strong>+15</strong> 位成功者</div>
+                        </div>
+                    </div>
+
+                    <!-- 視覺化漏斗結果 -->
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between text-xs font-semibold text-slate-500 px-1">
+                            <span>初始開始人數</span>
+                            <span>1,000 人 (100%)</span>
+                        </div>
+                        <div class="w-full bg-slate-200 h-7 rounded-lg overflow-hidden flex items-center px-3 text-xs font-bold text-slate-700">
+                            1,000 人
+                        </div>
+
+                        <div class="flex items-center justify-between text-xs font-semibold text-blue-700 px-1 pt-1">
+                            <span>完成首課人數</span>
+                            <span id="num-complete">750 人</span>
+                        </div>
+                        <div class="w-full bg-slate-100 h-7 rounded-lg overflow-hidden">
+                            <div id="bar-complete" class="bg-blue-500 h-full rounded-lg flex items-center px-3 text-xs font-bold text-white transition-all duration-300" style="width: 75%">750 人</div>
+                        </div>
+
+                        <div class="flex items-center justify-between text-xs font-semibold text-indigo-700 px-1 pt-1">
+                            <span>第7天回來測驗人數</span>
+                            <span id="num-return">300 人</span>
+                        </div>
+                        <div class="w-full bg-slate-100 h-7 rounded-lg overflow-hidden">
+                            <div id="bar-return" class="bg-indigo-500 h-full rounded-lg flex items-center px-3 text-xs font-bold text-white transition-all duration-300" style="width: 30%">300 人</div>
+                        </div>
+
+                        <div class="mt-4 p-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white flex items-center justify-between shadow-md">
+                            <div>
+                                <div class="text-xs text-emerald-100 font-medium">預期第 7 天成功用出目標詞人數</div>
+                                <div class="text-[11px] text-emerald-200 mt-0.5">公式：1,000 × 完成率 × 回測率 × 答對率 (四捨五入)</div>
+                            </div>
+                            <div class="text-3xl sm:text-4xl font-black font-mono" id="final-success">180 <span class="text-base font-normal">人</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右側：嚴謹 A/B 實驗設計規範 -->
+                <div class="lg:col-span-5 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between space-y-6">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 text-indigo-600 font-bold text-xs uppercase tracking-wider mb-2">
+                            <i class="fa-solid fa-flask"></i>
+                            <span>A/B 實驗方法論</span>
+                        </div>
+                        <h3 class="font-bold text-xl text-slate-900 mb-4">先測「逐步撤掉提示」是否有效</h3>
+                        
+                        <div class="space-y-4 text-sm text-slate-600">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</div>
+                                <div>
+                                    <strong class="text-slate-900 block">分層隨機分組</strong>
+                                    按程度分層，隨機分到「固定選項組」或「逐步撤除提示組」。兩組使用相同詞彙、情境、時長與提醒。
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</div>
+                                <div>
+                                    <strong class="text-slate-900 block">第 7 天未見情境盲評</strong>
+                                    在當天複習前，用<strong>未看過的新情境</strong>測試，依詞義與搭配是否恰當進行盲評。
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</div>
+                                <div>
+                                    <strong class="text-slate-900 block">全體分組者為分母 (ITT 原則)</strong>
+                                    主要指標為「全體分組者中成功完成回測並答對的比例」，邀請未完成首課者回測，並另列缺測率，<strong>避免把未回來的人誤判為已遺忘</strong>。
+                                </div>
+                            </div>
+
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 rounded-full bg-blue-100 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">4</div>
+                                <div>
+                                    <strong class="text-slate-900 block">課後專注度與難度診斷</strong>
+                                    課後抽樣用 1–5 分詢問「剛才我有多專心？」另問難度太易、剛好或太難，同步追蹤中途退出率（報告組間差及 95% 信賴區間）。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200/80 text-xs text-slate-500">
+                        <strong class="text-slate-700">研究嚴謹性註記：</strong>自評僅作產品診斷，正式心流研究應採驗證量表，且須事前訂定最小有意義差異與樣本數。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 頁尾與資料來源 -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800 mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-slate-800">
+                <div class="md:col-span-4">
+                    <div class="flex items-center space-x-2 text-white font-bold text-lg mb-3">
+                        <span class="w-7 h-7 rounded-lg bg-blue-600 flex items-center justify-center text-xs">WF</span>
+                        <span>WORD FLOW / AI</span>
+                    </div>
+                    <p class="text-xs leading-relaxed text-slate-400">
+                        學習體驗研究 ・ 2026.12.08<br>
+                        2027 英語字彙學習平台的心流趨勢報告互動摘要。
+                    </p>
+                </div>
+                <div class="md:col-span-8">
+                    <h4 class="text-xs font-bold text-slate-300 uppercase tracking-wider mb-3">資料來源與參考文獻</h4>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                        <div class="bg-slate-800/60 px-3 py-2 rounded border border-slate-700/50">[1] 2025 語言報告</div>
+                        <div class="bg-slate-800/60 px-3 py-2 rounded border border-slate-700/50">[2] 2026 Q2 季報</div>
+                        <div class="bg-slate-800/60 px-3 py-2 rounded border border-slate-700/50">[3] 2026 Q3 股東信</div>
+                        <div class="bg-slate-800/60 px-3 py-2 rounded border border-slate-700/50">[4] 心流與字彙研究, 表1</div>
+                        <div class="bg-slate-800/60 px-3 py-2 rounded border border-slate-700/50">[5] 第二語言心流系統回顧</div>
+                        <div class="bg-slate-800/60 px-3 py-2 rounded border border-slate-700/50">[6] 刻意字彙學習統合分析</div>
+                        <div class="bg-slate-800/60 px-3 py-2 rounded border border-slate-700/50">[7] 間隔練習統合分析</div>
+                        <div class="bg-slate-800/60 px-3 py-2 rounded border border-slate-700/50">[8] 自主練習功能</div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-6 text-center text-xs text-slate-500">
+                © 2026–2027 WordFlow AI Learning Experience Research. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- 互動邏輯腳本 -->
+    <script>
+        // 1. 圖1 篩選切換
+        function toggleChart1(type) {
+            const dauGroups = document.querySelectorAll('.c1-dau');
+            const mauGroups = document.querySelectorAll('.c1-mau');
+            const btns = ['all', 'dau', 'mau'];
+            
+            btns.forEach(b => {
+                const el = document.getElementById('btn-c1-' + b);
+                if (b === type) {
+                    el.className = 'px-3 py-1.5 rounded-md bg-white text-blue-600 shadow-sm transition font-bold';
+                } else {
+                    el.className = 'px-3 py-1.5 rounded-md text-slate-600 hover:text-slate-900 transition';
+                }
+            });
+
+            if (type === 'all') {
+                dauGroups.forEach(el => el.style.display = 'block');
+                mauGroups.forEach(el => el.style.display = 'block');
+            } else if (type === 'dau') {
+                dauGroups.forEach(el => el.style.display = 'block');
+                mauGroups.forEach(el => el.style.display = 'none');
+            } else if (type === 'mau') {
+                dauGroups.forEach(el => el.style.display = 'none');
+                mauGroups.forEach(el => el.style.display = 'block');
+            }
+        }
+
+        // 2. 五大測試方向資料與切換
+        const directionsData = [
+            {
+                badge: "優先順序 01 • 直接研究支持 [6-7]",
+                badgeClass: "bg-emerald-100 text-emerald-800",
+                title: "01 主動回想 (Active Recall)",
+                design: "逐步收起選項，隔天先讓使用者自己輸入英文。強迫大腦進行「詞形回想」，而非單純依賴視覺辨識。",
+                fail: "重複原句，讓人只記住答案位置或固定句型，換個情境就無法使用。"
+            },
+            {
+                badge: "優先順序 02 • 間接依據 [4-5]",
+                badgeClass: "bg-blue-100 text-blue-800",
+                title: "02 難度調整 (Dynamic Difficulty)",
+                design: "連錯兩次提供首字母，連續答對再移除提示。讓挑戰始終維持在學習者的「心流通道」內，避免過難受挫或過易無聊。",
+                fail: "只依答題速度升級，會誤判打字較慢或習慣謹慎思考的成人學習者。"
+            },
+            {
+                badge: "優先順序 03 • 已上線功能參考 [8]",
+                badgeClass: "bg-blue-100 text-blue-800",
+                title: "03 自主練習 (Self-Directed Practice)",
+                design: "精簡入口，僅提供「複習錯題」與「直接開口」，並預設接續上次進度，降低啟動門檻。參考 Duolingo 2026 開放的免費自主練習。",
+                fail: "選項太多，學習者開始前就得做太多決定（選擇疲勞），導致還沒進入心流就先離開。"
+            },
+            {
+                badge: "優先順序 04 • 產品假設",
+                badgeClass: "bg-purple-100 text-purple-800",
+                title: "04 情境式 AI 對話 (Contextual AI Roleplay)",
+                design: "要求學習者用同一目標詞完成兩輪對話，且對話結束後「只訂正一個重點」，保持溝通流暢度與成就感。",
+                fail: "語音辨識誤判或 AI 回覆等待時間過長，嚴重打斷思考連貫性與心流狀態。"
+            },
+            {
+                badge: "優先順序 05 • 產品假設",
+                badgeClass: "bg-purple-100 text-purple-800",
+                title: "05 專注與記憶分開看 (Decoupled Metrics)",
+                design: "課後抽樣詢問當下專注度，隔週再測新情境造句，分別評估「當下心流體驗」與「長期記憶遷移」。",
+                fail: "只調查順利完成課程者，漏掉中途受挫退出者，造成嚴重的倖存者偏差。"
+            }
+        ];
+
+        function selectDirection(idx) {
+            const cards = document.querySelectorAll('.dir-card');
+            cards.forEach((card, i) => {
+                const numSpan = card.querySelector('span:first-child');
+                if (i === idx) {
+                    card.className = 'dir-card cursor-pointer bg-white border-2 border-blue-600 rounded-2xl p-5 shadow-md transition-all transform -translate-y-1';
+                    numSpan.className = 'text-2xl font-black text-blue-600';
+                } else {
+                    card.className = 'dir-card cursor-pointer bg-white border border-slate-200 hover:border-blue-300 rounded-2xl p-5 shadow-sm transition-all';
+                    numSpan.className = 'text-2xl font-black text-slate-400';
+                }
+            });
+
+            const data = directionsData[idx];
+            const detailBox = document.getElementById('direction-detail');
+            detailBox.classList.remove('animate-fade-in');
+            void detailBox.offsetWidth; // trigger reflow
+            detailBox.classList.add('animate-fade-in');
+
+            const badgeEl = document.getElementById('det-badge');
+            badgeEl.textContent = data.badge;
+            badgeEl.className = `text-xs font-bold px-2.5 py-1 rounded-full ${data.badgeClass}`;
+            document.getElementById('det-title').textContent = data.title;
+            document.getElementById('det-design').innerHTML = `<strong>具體設計：</strong>${data.design}`;
+            document.getElementById('det-fail').textContent = data.fail;
+        }
+
+        // 3. 五分鐘微課程互動模擬器
+        const lessonStages = [
+            { step: 1, name: "理解詞義", time: "40秒", goal: "建立聲音、拼字與情境語意的連結" },
+            { step: 2, name: "句子組裝", time: "40秒", goal: "熟悉英文疑問句的語序結構" },
+            { step: 3, name: "文法辨識", time: "35秒", goal: "根據單複數變化動態調整句型" },
+            { step: 4, name: "情境造句", time: "60秒", goal: "撤除例句提示，嘗試主動提取英文" },
+            { step: 5, name: "口說應用", time: "75秒", goal: "在真實對話轉折中即時反應" },
+            { step: 6, name: "訂正與再試", time: "50秒", goal: "聚焦單一重點修正並遷移至新情境" }
+        ];
+
+        let currentStep = 0;
+        let assembledWords = [];
+
+        function renderLessonNav() {
+            const nav = document.getElementById('lesson-steps-nav');
+            nav.innerHTML = lessonStages.map((s, idx) => {
+                const isActive = idx === currentStep;
+                const isDone = idx < currentStep;
+                let bgClass = "bg-white/5 border-white/10 text-slate-400 hover:bg-white/10";
+                if (isActive) bgClass = "bg-blue-600 border-blue-400 text-white shadow-lg ring-2 ring-blue-400/50";
+                else if (isDone) bgClass = "bg-emerald-900/40 border-emerald-500/40 text-emerald-300";
+
+                return `
+                    <button onclick="goToStep(${idx})" class="p-2.5 rounded-xl border text-left transition ${bgClass}">
+                        <div class="flex justify-between items-center text-[11px] opacity-80 mb-0.5">
+                            <span>階段 0${s.step}</span>
+                            <span class="font-mono">${s.time}</span>
+                        </div>
+                        <div class="font-bold text-xs sm:text-sm truncate">${isDone ? '✓ ' : ''}${s.name}</div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function goToStep(idx) {
+            currentStep = idx;
+            assembledWords = [];
+            renderLessonNav();
+            renderLessonStage();
+        }
+
+        function resetLesson() {
+            goToStep(0);
+        }
+
+        function renderLessonStage() {
+            const stage = document.getElementById('lesson-stage');
+            const info = lessonStages[currentStep];
+            
+            let contentHTML = `
+                <div class="flex flex-wrap justify-between items-center gap-2 pb-4 border-b border-slate-100">
+                    <div>
+                        <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">階段 0${info.step} / 06 • 建議時長 ${info.time}</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-1.5">${info.name}</h3>
+                    </div>
+                    <div class="text-xs text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">
+                        <i class="fa-solid fa-bullseye text-blue-500 mr-1"></i>設計目的：${info.goal}
+                    </div>
+                </div>
+            `;
+
+            if (currentStep === 0) {
+                contentHTML += `
+                    <div class="my-6 text-center space-y-4 animate-fade-in">
+                        <div class="inline-block bg-amber-50 border border-amber-200 text-amber-800 text-xs px-3 py-1 rounded-full">
+                            情境：你走進咖啡店，看到靠牆有個空位
+                        </div>
+                        <div class="p-6 bg-slate-50 rounded-2xl border border-slate-200 max-w-lg mx-auto">
+                            <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">
+                                Is this seat <span class="text-blue-600 underline decoration-2 underline-offset-4">available</span>?
+                            </div>
+                            <div class="text-base text-slate-600 font-medium">這個位子有人坐嗎？（這個位子是空的嗎？）</div>
+                        </div>
+                        <p class="text-xs text-slate-500">注意：<code class="text-blue-600 font-bold">available</code> 在此指「（座位、時間等）可使用的、空的」。</p>
+                    </div>
+                    <div class="flex justify-end pt-4 border-t border-slate-100">
+                        <button onclick="goToStep(1)" class="px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow transition flex items-center">
+                            我理解了，下一步 <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                `;
+            } else if (currentStep === 1) {
+                const words = ["available", "this seat", "Is"];
+                contentHTML += `
+                    <div class="my-4 space-y-4 animate-fade-in">
+                        <p class="text-sm font-medium text-slate-700">請點擊下方字卡，將 <code class="bg-slate-100 px-1.5 py-0.5 rounded font-bold">available</code>、<code class="bg-slate-100 px-1.5 py-0.5 rounded font-bold">this seat</code>、<code class="bg-slate-100 px-1.5 py-0.5 rounded font-bold">Is</code> 排成正確問句：</p>
+                        
+                        <div id="sentence-box" class="min-h-[56px] p-3 bg-slate-100 border-2 border-dashed border-slate-300 rounded-xl flex flex-wrap items-center gap-2">
+                            <span class="text-xs text-slate-400">點擊下方單字組裝句子...</span>
+                        </div>
+
+                        <div class="flex flex-wrap gap-3 justify-center pt-2" id="word-bank">
+                            ${words.map(w => `<button onclick="addWord('${w}', this)" class="px-4 py-2.5 bg-white border-2 border-slate-200 hover:border-blue-500 rounded-xl font-bold text-slate-800 shadow-sm transition">${w}</button>`).join('')}
+                        </div>
+                        <div id="step2-feedback" class="text-center text-sm font-bold min-h-[24px]"></div>
+                    </div>
+                    <div class="flex justify-between pt-4 border-t border-slate-100">
+                        <button onclick="goToStep(1)" class="text-xs text-slate-500 hover:text-slate-800">重置字卡</button>
+                        <button id="btn-step2-next" onclick="goToStep(2)" class="px-6 py-2.5 bg-slate-200 text-slate-400 font-bold rounded-xl cursor-not-allowed transition" disabled>
+                            下一階段 <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                `;
+            } else if (currentStep === 2) {
+                contentHTML += `
+                    <div class="my-4 space-y-5 animate-fade-in text-center">
+                        <p class="text-sm font-medium text-slate-700">現在你想幫朋友一起找位子，主詞換成複數的 <strong class="text-blue-600">two seats</strong>，請選擇正確的開頭：</p>
+                        <div class="text-2xl font-bold text-slate-900 bg-slate-50 py-5 px-4 rounded-xl border border-slate-200">
+                            <span id="grammar-blank" class="inline-block w-20 border-b-2 border-blue-600 text-blue-600">___</span> two seats available?
+                        </div>
+                        <div class="flex justify-center gap-4">
+                            <button onclick="checkGrammar('Is')" class="px-8 py-3 rounded-xl border-2 border-slate-200 hover:border-blue-500 font-bold text-lg transition">Is</button>
+                            <button onclick="checkGrammar('Are')" class="px-8 py-3 rounded-xl border-2 border-slate-200 hover:border-blue-500 font-bold text-lg transition">Are</button>
+                        </div>
+                        <div id="step3-feedback" class="text-sm font-bold min-h-[24px]"></div>
+                    </div>
+                    <div class="flex justify-end pt-4 border-t border-slate-100">
+                        <button id="btn-step3-next" onclick="goToStep(3)" class="px-6 py-2.5 bg-slate-200 text-slate-400 font-bold rounded-xl cursor-not-allowed transition" disabled>
+                            下一階段 <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                `;
+            } else if (currentStep === 3) {
+                contentHTML += `
+                    <div class="my-4 space-y-4 animate-fade-in">
+                        <div class="bg-amber-50 border border-amber-200 p-3.5 rounded-xl text-xs text-amber-900 flex items-center justify-between">
+                            <span><i class="fa-solid fa-eye-slash mr-1.5"></i><strong>提示已收起：</strong>進入「主動回想」階段！</span>
+                            <button onclick="document.getElementById('hint-step4').classList.toggle('hidden')" class="underline font-bold">需要提示？</button>
+                        </div>
+                        <div id="hint-step4" class="hidden text-xs bg-slate-100 p-2.5 rounded-lg text-slate-600">
+                            首字母提示：I... t... w... t... a...? (窗邊的桌子 = the window table)
+                        </div>
+                        <p class="text-sm font-bold text-slate-800">任務：請用英文詢問店員「窗邊有沒有空桌？」</p>
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <input type="text" id="input-step4" placeholder="請輸入英文問句 (例如: Is the window table available?)" class="flex-1 px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:border-blue-600 text-sm">
+                            <button onclick="checkStep4()" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl text-sm transition">送出造句</button>
+                        </div>
+                        <div id="step4-feedback" class="text-sm font-medium min-h-[24px]"></div>
+                    </div>
+                    <div class="flex justify-end pt-4 border-t border-slate-100">
+                        <button id="btn-step4-next" onclick="goToStep(4)" class="px-6 py-2.5 bg-slate-200 text-slate-400 font-bold rounded-xl cursor-not-allowed transition" disabled>
+                            進入對話挑戰 <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                `;
+            } else if (currentStep === 4) {
+                contentHTML += `
+                    <div class="my-4 space-y-4 animate-fade-in">
+                        <div class="flex items-start space-x-3 bg-slate-100 p-4 rounded-2xl">
+                            <div class="w-9 h-9 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold shrink-0">店員</div>
+                            <div>
+                                <div class="text-xs text-slate-500 mb-0.5">咖啡店店員說：</div>
+                                <div class="font-bold text-slate-900">"Sorry, downstairs is completely full right now."</div>
+                                <div class="text-xs text-slate-600">（抱歉，樓下現在全滿了。）</div>
+                            </div>
+                        </div>
+                        <p class="text-sm font-bold text-slate-800">你的任務：接著詢問「樓上是否有位子？」（支持語音逐字稿確認或文字作答）</p>
+                        <div class="flex flex-col sm:flex-row gap-2">
+                            <input type="text" id="input-step5" value="Are there any seats available upstairs?" class="flex-1 px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:border-blue-600 text-sm">
+                            <button onclick="checkStep5()" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl text-sm transition">確認並送出</button>
+                        </div>
+                        <p class="text-[11px] text-slate-400">設計細節：若語音辨識不確定，系統先讓學習者確認逐字稿，並提供文字作答，避免打斷心流。</p>
+                        <div id="step5-feedback" class="text-sm font-medium min-h-[24px]"></div>
+                    </div>
+                    <div class="flex justify-end pt-4 border-t border-slate-100">
+                        <button id="btn-step5-next" onclick="goToStep(5)" class="px-6 py-2.5 bg-slate-200 text-slate-400 font-bold rounded-xl cursor-not-allowed transition" disabled>
+                            最後一步：訂正與遷移 <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                `;
+            } else if (currentStep === 5) {
+                contentHTML += `
+                    <div class="my-4 space-y-4 animate-fade-in">
+                        <div class="bg-emerald-50 border border-emerald-200 p-4 rounded-xl">
+                            <div class="text-xs font-bold text-emerald-800 uppercase mb-1">AI 教練回饋原則：只改一處，再說一次</div>
+                            <p class="text-sm text-emerald-900">
+                                你的回答 <strong>"Are there any seats available upstairs?"</strong> 非常自然！<br>
+                                若剛才說成 <em>"Is there any seats..."</em>，系統只會提醒你將 <strong>Is</strong> 改為 <strong>Are</strong>（搭配複數 seats），不會一次糾正太多文法細節。
+                            </p>
+                        </div>
+                        <div class="p-4 bg-blue-50 border border-blue-200 rounded-xl">
+                            <div class="text-xs font-bold text-blue-800 mb-1">🎯 情境遷移驗證（答對者改用新情境）：</div>
+                            <p class="text-sm text-slate-800">太棒了！你已經掌握了 <code class="font-bold text-blue-700">available</code>。現在想像你在<strong>預約美髮師時間</strong>，試著在心中造出一句話，我們將在<strong>第 1、3、7 天</strong>為你安排新情境複習！</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center pt-4 border-t border-slate-100">
+                        <span class="text-xs font-bold text-emerald-600"><i class="fa-solid fa-check-circle mr-1"></i>已完成 5 分鐘心流微課程體驗</span>
+                        <button onclick="resetLesson()" class="px-5 py-2 bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold rounded-xl transition">
+                            重新體驗一次
+                        </button>
+                    </div>
+                `;
+            }
+
+            stage.innerHTML = contentHTML;
+        }
+
+        // 階段 2 互動函數
+        function addWord(word, btnEl) {
+            btnEl.disabled = true;
+            btnEl.classList.add('opacity-40', 'cursor-not-allowed');
+            assembledWords.push(word);
+            
+            const box = document.getElementById('sentence-box');
+            box.innerHTML = assembledWords.map(w => `<span class="px-3 py-1.5 bg-blue-600 text-white font-bold rounded-lg text-sm shadow-sm">${w}</span>`).join('') + (assembledWords.length === 3 ? '<span class="font-bold text-lg text-slate-800 ml-1">?</span>' : '');
+
+            if (assembledWords.length === 3) {
+                const sentence = assembledWords.join(' ');
+                const fb = document.getElementById('step2-feedback');
+                const nextBtn = document.getElementById('btn-step2-next');
+                if (sentence === "Is this seat available") {
+                    fb.innerHTML = '<span class="text-emerald-600">✓ 正確！"Is this seat available?" 語序完全正確！</span>';
+                    nextBtn.disabled = false;
+                    nextBtn.className = "px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow transition cursor-pointer";
+                } else {
+                    fb.innerHTML = '<span class="text-rose-600">✗ 順序有點不對喔！英文問句要把 Be 動詞 (Is) 放在最前面，請按左下角重置再試一次。</span>';
+                }
+            }
+        }
+
+        // 階段 3 互動函數
+        function checkGrammar(choice) {
+            const blank = document.getElementById('grammar-blank');
+            const fb = document.getElementById('step3-feedback');
+            const nextBtn = document.getElementById('btn-step3-next');
+            blank.textContent = choice;
+
+            if (choice === 'Are') {
+                fb.innerHTML = '<span class="text-emerald-600">✓ 答對了！two seats 是複數，所以用 Are。</span>';
+                nextBtn.disabled = false;
+                nextBtn.className = "px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow transition cursor-pointer";
+            } else {
+                fb.innerHTML = '<span class="text-rose-600">✗ two seats 是兩個位子（複數），再試一次看看！</span>';
+            }
+        }
+
+        // 階段 4 互動函數
+        function checkStep4() {
+            const val = document.getElementById('input-step4').value.trim().toLowerCase();
+            const fb = document.getElementById('step4-feedback');
+            const nextBtn = document.getElementById('btn-step4-next');
+
+            if (val.includes('available') && (val.includes('window') || val.includes('table'))) {
+                fb.innerHTML = '<span class="text-emerald-600">✓ 很棒！你成功在不看例句的情況下主動產出了句子。</span>';
+                nextBtn.disabled = false;
+                nextBtn.className = "px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow transition cursor-pointer";
+            } else {
+                fb.innerHTML = '<span class="text-amber-600">請試著在句子中包含 "window" (或 "table") 與目標詞 "available" 喔！</span>';
+            }
+        }
+
+        // 階段 5 互動函數
+        function checkStep5() {
+            const val = document.getElementById('input-step5').value.trim().toLowerCase();
+            const fb = document.getElementById('step5-feedback');
+            const nextBtn = document.getElementById('btn-step5-next');
+
+            if (val.includes('available') && val.includes('upstairs')) {
+                fb.innerHTML = '<span class="text-emerald-600">✓ 逐字稿已確認！可接受的 natural 說法之一，允許其他自然表達。</span>';
+                nextBtn.disabled = false;
+                nextBtn.className = "px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow transition cursor-pointer";
+            } else {
+                fb.innerHTML = '<span class="text-amber-600">請確認句子中有包含 "upstairs" 與 "available"。</span>';
+            }
+        }
+
+        // 4. 圖4 漏斗模擬器更新
+        function setScenario(c, r, corr) {
+            document.getElementById('slider-complete').value = c;
+            document.getElementById('slider-return').value = r;
+            document.getElementById('slider-correct').value = corr;
+            updateFunnel();
+        }
+
+        function updateFunnel() {
+            const cRate = parseInt(document.getElementById('slider-complete').value);
+            const rRate = parseInt(document.getElementById('slider-return').value);
+            const corrRate = parseInt(document.getElementById('slider-correct').value);
+
+            document.getElementById('val-complete').textContent = cRate + '%';
+            document.getElementById('val-return').textContent = rRate + '%';
+            document.getElementById('val-correct').textContent = corrRate + '%';
+
+            const completeUsers = Math.round(1000 * (cRate / 100));
+            const returnUsers = Math.round(completeUsers * (rRate / 100));
+            const successUsers = Math.round(1000 * (cRate / 100) * (rRate / 100) * (corrRate / 100));
+
+            document.getElementById('num-complete').textContent = completeUsers + ' 人';
+            const barComplete = document.getElementById('bar-complete');
+            barComplete.style.width = cRate + '%';
+            barComplete.textContent = completeUsers + ' 人';
+
+            document.getElementById('num-return').textContent = returnUsers + ' 人';
+            const barReturn = document.getElementById('bar-return');
+            const returnPctOfTotal = (returnUsers / 1000) * 100;
+            barReturn.style.width = Math.max(returnPctOfTotal, 8) + '%';
+            barReturn.textContent = returnUsers + ' 人';
+
+            document.getElementById('final-success').innerHTML = `${successUsers} <span class="text-base font-normal">人</span>`;
+        }
+
+        // 初始化頁面互動元素
+        window.onload = function() {
+            renderLessonNav();
+            renderLessonStage();
+            updateFunnel();
+        };
+    </script>
+</body>
+</html>
